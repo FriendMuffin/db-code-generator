@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenbank Code Generator</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Tailwind CSS CDN als Fallback -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <div class="bg-white shadow-sm border-b">
+        <div class="max-w-6xl mx-auto px-4 py-4">
+            <div class="flex items-center gap-3">
+                <i data-lucide="database" class="text-blue-500" width="32" height="32"></i>
+                <h1 class="text-2xl font-bold text-gray-900">Datenbank Code Generator</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hauptcontainer -->
+    <div class="max-w-6xl mx-auto px-4 py-8">
+        <!-- Progress Steps -->
+        <div id="progress-steps" class="flex justify-center mb-8"></div>
+        
+        <!-- Step Container -->
+        <div id="step-container" class="bg-white rounded-lg shadow-sm p-6"></div>
+    </div>
+
+    <!-- Module laden -->
+    <script type="module" src="main.js"></script>
+</body>
+</html>
